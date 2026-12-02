@@ -1,0 +1,46 @@
+
+body { 
+    font-family: sans-serif;
+    background-color: lightgray ;
+    font-size: 16px;
+    margin: 0;
+
+}
+
+section {
+    padding: 20px;
+    margin-bottom: 15px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0px 2px 5px rgb(0 0 0 / 0.15);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    
+}
+
+a {
+    color: darkblue;
+    text-decoration: none;
+    font-weight: 500;
+    transition-property: color;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in;
+    transition-delay: 0.1s;
+}
+
+a:hover {
+    color: blueviolet;
+    cursor: pointer;
+}
+
+.laboratoires-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
