@@ -44,3 +44,48 @@ a:hover {
     gap: 20px;
     flex-wrap: wrap;
 }
+
+.laboratoires-container article {
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 250px;
+    flex-grow: 1;
+}
+
+.laboratoires-container article:hover {
+    transform:translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.laboratoires-container article button {
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    font-size:14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition-property: background-color;
+    transition-duration: 0.3s;
+    width: 100%;
+    margin-top: 15px;
+    text-align: center;
+    min-height: 180px;
+}
+
+.laboratoires-container article button:hover {
+    background-color: darkblue;
+}
+
+@media (max-width: 600px) {
+    .laboratoires-container {
+        flex-direction: column;
+    }
+}
