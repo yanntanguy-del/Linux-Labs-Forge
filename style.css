@@ -89,3 +89,39 @@ a:hover {
         flex-direction: column;
     }
 }
+
+
+.carte-laboratoire {
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 250px;
+    flex-grow: 1;
+    min-height: 180px;
+    transition: all 0.3s ease;
+}
+
+.carte-laboratoire:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.carte-laboratoire button {
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.carte-laboratoire button:hover {
+    background-color: darkblue;
+    cursor: pointer;
+}
